@@ -3,3 +3,8 @@ obj/
 .vs/
 *.user
 *.suo
+
+# Local app settings (do not commit real connection strings)
+src/LibraryManagement.Wpf/appsettings.json
+src/LibraryManagement.Wpf/appsettings.Development.json
+!src/LibraryManagement.Wpf/appsettings.Example.json
