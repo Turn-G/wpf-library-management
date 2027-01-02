@@ -14,7 +14,7 @@ public partial class MainWindow : Window
 
         var repo = new SqlBookRepository(App.LibraryConnectionString);
         _booksViewModel = new BooksViewModel(repo);
-        DataContext = _booksViewModel;
+        DataContext = new MainViewModel(_booksViewModel);
 
         Loaded += OnLoaded;
     }
